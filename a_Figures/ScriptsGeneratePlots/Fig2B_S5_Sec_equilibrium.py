@@ -1,4 +1,4 @@
-from z_AuxData_Scripts.aux_pyScripts.constant_steady_lines_model import *
+from z_AuxData_Scripts.aux_pyScripts.produce_burial_exposure_model import *
 import numpy as np
 from matplotlib.patches import Ellipse
 import matplotlib.legend_handler as handler

@@ -1,6 +1,6 @@
 from matplotlib import pyplot as plt
 from matplotlib.patches import Ellipse
-from z_AuxData_Scripts.aux_pyScripts.constant_steady_lines_model import burial_exposure_model
+from z_AuxData_Scripts.aux_pyScripts.produce_burial_exposure_model import burial_exposure_model
 from z_AuxData_Scripts.aux_pyScripts.nuclide_prod_concentration import *
 import matplotlib.legend_handler as handler
 import matplotlib as mpl

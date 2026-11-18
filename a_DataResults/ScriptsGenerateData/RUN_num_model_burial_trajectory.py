@@ -77,10 +77,10 @@ if __name__ == "__main__":
     density = 1.7
     n_trials = 10000
 
-    time_burial_min, time_burial_max = 10_000, 1_000_000
+    time_burial_min, time_burial_max = 18_000_000, 20_000_000
     time_erosion_min, time_erosion_max = 1_000_000, 20_000_000
 
-    depo_rate_min, depo_rate_max = 0.0001, 1.0  # cm/yr
+    depo_rate_min, depo_rate_max = 0.0001, 0.01  # cm/yr
     erosion_min, erosion_max = 5e-4,2.5e-3  # cm/yr
 
     dep_low = np.log10(depo_rate_min)
@@ -94,8 +94,8 @@ if __name__ == "__main__":
     all_results_csv = []
     all_trajectories_pkl = [] #saves trajectory series - n10 and ratio for each timestep
 
-    path_save_csv = os.path.join(path_table, f"Results_[{sample_id}]_R{reference_sample}_D{density}.csv")
-    path_save_pkl = os.path.join(path_table, f"Trajectories_[{sample_id}]_R{reference_sample}_D{density}.pkl")
+    path_save_csv = os.path.join(path_table, f"testing_Results_[{sample_id}]_R{reference_sample}_D{density}.csv")
+    path_save_pkl = os.path.join(path_table, f"testing_Trajectories_[{sample_id}]_R{reference_sample}_D{density}.pkl")
 
     config = SimpleNamespace(
         sample_id=sample_id,reference_sample=reference_sample, density=density,path_table=path_table,

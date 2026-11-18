@@ -4,6 +4,7 @@ import os
 
 from matplotlib.ticker import FixedLocator
 
+plt.rcParams['font.family'] = 'Arial'
 
 main_path = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 fig_dir = main_path + "/a_Figures/Plots"
@@ -61,7 +62,7 @@ ax1.errorbar(
     fmt="none",
     ecolor="#2C2C1C",
     zorder=1,
-    elinewidth=0.3
+    elinewidth=0.5
 )
 
 ax1.scatter(
@@ -69,27 +70,28 @@ ax1.scatter(
     relief_values,
     c=colors,
     edgecolors="black",
-    s=9,
-    linewidths=0.3,
+    s=19,
+    linewidths=0.5,
     zorder=2
 )
-ax1.annotate("A", (0.00095, 0.89), xycoords="axes fraction",weight="bold", fontsize=12, fontname="Arial")
+ax1.annotate("A", (0.00095, 1.02), xycoords="axes fraction",weight="bold", fontsize=12, fontname="Arial")
 ax1.set_facecolor(color="#FAFAFA")
-ax1.set_ylabel("Relief [m]", fontsize=8)
+
+ax1.set_ylabel("Relief [m]", fontsize=12,fontname="Arial")
 ax1.set_box_aspect(0.5)
 
-ax2.annotate("B", (0.0009, 0.89), xycoords="axes fraction",weight="bold", fontsize=12, fontname="Arial")
-ax2.set_xlabel("Erosion rate [m/Myr]", fontsize=8)
+ax2.annotate("B", (0.0009, 1.02), xycoords="axes fraction",weight="bold", fontsize=12, fontname="Arial")
+ax2.set_xlabel("Erosion rate [m/Myr]", fontsize=12,fontname="Arial")
 
 ax2.set_facecolor(color="#FAFAFA")
 ax2.hist(
     erosion,
     bins=13,
     edgecolor="black",
-    linewidth=0.3,
+    linewidth=0.5,
     color="#F7FCD9"
 )
-ax2.set_ylabel("Count", fontsize=8)
+ax2.set_ylabel("Count", fontsize=12,fontname="Arial")
 ax2.set_box_aspect(0.5)
 ax2.yaxis.set_label_position("left")
 
@@ -97,15 +99,19 @@ for axis in ["top", "bottom", "left", "right"]:
     ax1.spines[axis].set_linewidth(0.5)
     ax2.spines[axis].set_linewidth(0.5)
 
-ax2.tick_params(axis="both", width=0.5, labelsize=6)
+ax2.tick_params(axis="both", width=0.5,labelsize=10)
 y_ticks = [1,3,5]
 ax2.yaxis.set_major_locator(FixedLocator(y_ticks))
-ax2.set_yticklabels(y_ticks)
-ax1.tick_params(axis="y", width=0.5, labelsize=6)
-ax1.tick_params(axis="x", width=0, labelsize=6)
+ax2.set_yticklabels(y_ticks,fontname="Arial")
+ax1.tick_params(axis="y", width=0.5, labelsize=10)
+ax1.tick_params(axis="x", width=0, labelsize=10)
+
+y1_ticks = [75,100,125]
+ax1.yaxis.set_major_locator(FixedLocator(y1_ticks))
+ax1.set_yticklabels(y1_ticks,fontname="Arial")
 
 fig = plt.gcf()
-fig.set_size_inches(3.5, 3)
+fig.set_size_inches(4, 3)
 
 os.makedirs(fig_dir, exist_ok=True)
 

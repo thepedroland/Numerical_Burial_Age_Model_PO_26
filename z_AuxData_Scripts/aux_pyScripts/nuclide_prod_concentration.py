@@ -49,6 +49,11 @@ class cosmo_production:
         )
         P_neg_muons_al_list = self._to_flat_list(P_neg_muons_al)
         P_fast_muons_al_list = self._to_flat_list(P_fast_muons_al)
+        # P_neg_muons_al_list = np.zeros(len(P_neg_muons_al_list))
+        # P_fast_muons_al_list = np.zeros(len(P_fast_muons_al_list))
+
+        # P_neg_muons_be_list = np.zeros(len(P_neg_muons_al_list))
+        # P_fast_muons_be_list = np.zeros(len(P_fast_muons_al_list))
 
         # Elementwise totals (NOT list concatenation)
         prod_total_be_list = [

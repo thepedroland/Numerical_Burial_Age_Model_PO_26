@@ -77,7 +77,7 @@ def load_dataset(sample_id=None,reference_sample=None):
         y_err_min = (ratio_n26_n10[ratio_min_idx]) * \
                     (np.sqrt((all_std_dev_n26[ratio_min_idx] / all_n26[ratio_min_idx]) ** 2
                              + (all_std_dev_n10[ratio_min_idx] / all_n10[ratio_min_idx]) ** 2))
-        measured_ratio_min_c = ratio_min - y_err_min
+        measured_ratio_min_c = 0
 
         ratio_max_idx = np.argmax(np.where(all_description_sample != 'burial', ratio_n26_n10, -np.inf))
         ratio_max = ratio_n26_n10[ratio_max_idx]
@@ -85,12 +85,12 @@ def load_dataset(sample_id=None,reference_sample=None):
         y_err_max = (ratio_n26_n10[ratio_max_idx]) * \
                     (np.sqrt((all_std_dev_n10[ratio_max_idx] / all_n10[ratio_max_idx]) ** 2
                              + (all_std_dev_n10[ratio_max_idx] / all_n10[ratio_max_idx]) ** 2))
-        measured_ratio_max_c = ratio_max - y_err_max
+        measured_ratio_max_c = 6.5
 
     return SimpleNamespace(**locals())
 
 def save_arguments_to_excel(var, config, output_dir=".", include_keys=None):
-    filename = f"{output_dir}/used_parameters_{config.sample_id}_R{config.reference_sample}_D{config.density}.xlsx"
+    filename = f"{output_dir}/testing_used_parameters_{config.sample_id}_R{config.reference_sample}_D{config.density}.xlsx"
 
     def to_dict(obj):
         if isinstance(obj, dict):

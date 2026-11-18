@@ -41,8 +41,8 @@ class deposition_trajectories():
         self.n26 = self.ratio * self.initial_n10
         self.n10 = self.initial_n10
 
-        lines_model = steady_state_model()
-        self.lines_between = lines_model.plot_steady_state_model(Rc_value='min', checking_only=True)
+        lines_model = burial_exposure_model()
+        self.lines_between = lines_model.plot_burial_exposure_model(Rc_value='min', checking_only=True)
 
     def check_simple_exposure_region(self):
         if not check_simple_exposure_region(self.initial_n10,self.ratio,self.lines_between):

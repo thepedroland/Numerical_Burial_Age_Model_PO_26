@@ -3,20 +3,17 @@ from matplotlib import pyplot as plt
 from matplotlib.ticker import FixedLocator
 from matplotlib.backends.backend_pdf import PdfPages
 import pandas as pd
-from z_AuxData_Scripts.aux_pyScripts.constant_steady_lines_model import steady_state_model
+from z_AuxData_Scripts.aux_pyScripts.constant_steady_lines_model import burial_exposure_model
 
 class set_trajectories:
     def __init__(self,sample_id,reference_sample,density,folder_path,plots_path):
         self.path_fig = plots_path + f"/solution_trajectories_[{sample_id}]_D{density}.pdf"
         self.pdf = PdfPages(self.path_fig)
         self.fig, self.ax = plt.subplots(dpi=30)  # low dpi = smaller/faster pages
-        self.path_pickle = folder_path + f"/NumSimResults/trajectories/Trajectories_latest_[BV-018]_RSB-017_D1.7.pkl"
+        self.path_pickle = folder_path + f"/trajectories/Trajectories_latest_[BV-018]_RSB-017_D1.7.pkl"
         self.df = pd.read_pickle(self.path_pickle)
 
-    def plot_trajectories(self,x_2s, y_2s,traj_plots_interval=1,plot_valids_only=False):
-
-        # if plot_valids_only:
-        #     self.df = self.df[self.df["Solution"] == True]
+    def plot_trajectories(self,x_2s, y_2s):
 
         for run, (be_serie, ratio_serie) in tqdm(enumerate(zip(self.df["N10 series"], self.df["Ratio series"])),
                                                  total=len(self.df),
@@ -30,8 +27,8 @@ class set_trajectories:
                     self.ax.plot(be_serie[i], ratio_serie[i], 'o', markersize=3, color='red')
 
                 self.ax.title.set_text(f"Simulation {run}")
-                lines_model = steady_state_model()
-                lines_between = lines_model.plot_steady_state_model(
+                lines_model = burial_exposure_model()
+                lines_between = lines_model.plot_burial_exposure_model(
                     Rc_value='mean', checking_only=True)
 
                 self.ax.fill(  # <-- FIX: plt.fill -> ax.fill (consistency with 'ax')

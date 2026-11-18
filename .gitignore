@@ -1,9 +1,10 @@
 a_DataResults/NumSimResults/trajectories
-z_ExtraAnalyzes/Production_Rates_Calculator-main
-z_backup
+zzz_ExtraAnalyzes/Production_Rates_Calculator-main
+zzz__backup
 a_Figures/Plots/SVG
-z_backup/chi_map.m
+zzz__backup/chi_map.m
 z_AuxData_Scripts/aux_scripts/matlab/modified_functions
 z_AuxData_Scripts/DrainageBasins
 .venv
-z_ExtraAnalyzes
+zzz_ExtraAnalyzes
+a_DataResults/NumSimResults/testing*

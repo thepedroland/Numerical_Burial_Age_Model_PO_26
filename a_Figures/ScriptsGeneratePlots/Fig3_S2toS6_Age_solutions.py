@@ -12,21 +12,19 @@ from cmcrameri import cm
 plt.rcParams['font.family'] = 'Arial'
 plt.rcParams['axes.linewidth'] = 0.5
 
-samples_id = ["BV-018"]
+samples_id =  ["BV-018","SB-013","SB-011", "SB-017"]
 density = 1.7
-plot_trajectories = True
-traj_plots_interval = 2 #each 5 runs plot
-plot_valids_only = True
+plot_trajectories = False
 
-reference_sample = "SB-011"
+reference_sample = "Surface"
 
 main_path = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
-folder_path = os.path.join(main_path, "a_DataResults")
+folder_path = os.path.join(main_path, "a_DataResults","NumSimResults")
 
 os.makedirs(main_path+"/a_Figures/Plots", exist_ok=True)
 plots_path = main_path+"/a_Figures/Plots"
 
-#20 for Figure 3 and 40 for Figure S10
+#20 for Figure 3 and 40 for Figure S6
 limit = 20 #Ma
 x_lim = limit
 
@@ -39,7 +37,7 @@ else:
 
 for i, sample_id in enumerate(samples_id):
     print("\u2B95 Plotting sample:", sample_id)
-    file_name_csv = os.path.join(folder_path, f"NumSimResults/Results_[{sample_id}]_R{reference_sample}_D{density}.csv")
+    file_name_csv = os.path.join(folder_path, f"Results_[{sample_id}]_R{reference_sample}_D{density}.csv")
     try:
         results_run = pd.read_csv(file_name_csv)
         print("\u2B95 Reading data from:", file_name_csv)
@@ -131,7 +129,7 @@ for i, sample_id in enumerate(samples_id):
         sc = ax.scatter(range_age_valid_final_n10, range_age_valid_final_ratio, s=3, c=range_age_valid_times_solution,
                         cmap=cm.nuuk, edgecolor="black", linewidth=0.05)
         ax.annotate(f"{sample_id[:2]+sample_id[-2:]}", (0.01, 0.95), xycoords="axes fraction",
-                    fontweight="bold", fontsize=7, fontname="Arial")
+                    fontweight="bold", fontsize=12, fontname="Arial")
     else:
         # ax.legend(loc="lower right", framealpha=1, fontsize=15, frameon=False,
         #           handler_map={Ellipse: HandlerEllipse()})
@@ -171,6 +169,7 @@ for i, sample_id in enumerate(samples_id):
     # --- inset histogram anchored to THIS subplot's bounding box, not the whole figure ---
 
     bins = np.linspace(0, limit, 20)
+    print(f"{sample_id} bins: {bins}")
 
     if sample_id == "SB-013":
         gap = 0.02
@@ -180,7 +179,7 @@ for i, sample_id in enumerate(samples_id):
 
         for a in (hist_ax1, hist_ax2):
             n, bins, patches = a.hist(range_age_valid_times_solution, bins=6,
-                   edgecolor="black", linewidth=0.3)
+                   edgecolor="black", linewidth=0.2)
 
             norm = plt.Normalize(bins.min(), bins.max())
             cmap = plt.get_cmap(cm.nuuk)
@@ -190,15 +189,15 @@ for i, sample_id in enumerate(samples_id):
 
         hist_ax1.set_xlim(0, 1.5)  # adjust to your data
         hist_ax2.set_xlim(1.5, 20)  # adjust to your data
-
+        print(f"{sample_id} bins: {bins}")
         # clean up the break
         hist_ax1.spines["right"].set_visible(False)
         hist_ax1.spines["left"].set_visible(True)
         hist_ax2.spines["left"].set_visible(False)
         hist_ax1.spines["top"].set_visible(False)
         hist_ax2.spines["top"].set_visible(False)
-        hist_ax2.tick_params(left=False,labelleft=False,labelsize=7,width=0.5)
-        hist_ax1.tick_params(left=True,labelleft=True,labelsize=7,width=0.5)
+        hist_ax2.tick_params(left=False,labelleft=False,labelsize=9,width=0.5)
+        hist_ax1.tick_params(left=True,labelleft=True,labelsize=9,width=0.5)
 
         # diagonal break marks
         d = 0.015
@@ -212,7 +211,7 @@ for i, sample_id in enumerate(samples_id):
     else:
         hist_ax = ax.inset_axes([0, 0, 0.9, 1])
         n, bins, patches = hist_ax.hist(range_age_valid_times_solution, bins=bins,
-                     edgecolor="black", linewidth=0.3)
+                     edgecolor="black", linewidth=0.2)
         hist_ax.set_xlim([0, x_lim])
 
         norm = plt.Normalize(bins.min(), bins.max())
@@ -223,11 +222,14 @@ for i, sample_id in enumerate(samples_id):
 
         hist_ax.set_facecolor('None')
         if sample_id == "SB-017":
-            hist_ax.set_xlabel(r"Solution Times 2$\sigma$ [Ma]", fontsize=7)
+            hist_ax.set_xlabel("Solution times 2$\sigma$ [Ma]", fontsize=10)
         else:
             hist_ax.set_xlabel("", fontsize=7)
-        # hist_ax.set_ylabel("Count", fontsize=8)
-        hist_ax.tick_params(axis="both", which="major", labelsize=7,width=0.3)
+        if sample_id == "BV-018":
+            hist_ax.set_ylabel("Count", fontsize=12)
+        else:
+            hist_ax.set_ylabel("", fontsize=7)
+        hist_ax.tick_params(axis="both", which="major", labelsize=9,width=0.3)
         from matplotlib.ticker import MaxNLocator
         hist_ax.xaxis.set_major_locator(MaxNLocator(nbins=5))
         hist_ax.yaxis.tick_left()
@@ -380,16 +382,16 @@ for i, sample_id in enumerate(samples_id):
     print("\u2705 Plots available in", fig_dir_2,"\n")
 
 fig_name = f"Fig3_Solutions_Profile_Ages_D{density}"
-#
-# if x_lim != 20:
-#     fig_name_3 = f"/supporting_figures/FigS6_Full_Solutions_Profile_Ages_D{density}"
-#     fig.savefig(f"{plots_path}/{fig_name_3}.png", dpi=300)
-# else:
-#     fig.tight_layout()
-#     fig.savefig(f"{plots_path}/{fig_name}.png", dpi=300)
-#     fig.savefig(f"{plots_path}/SVG/SVG_{fig_name}.svg", format="svg")
-#
+
+if x_lim != 20:
+    fig_name_3 = f"SupMaterial/FigS6_Full_Solutions_Profile_Ages_D{density}"
+    fig.savefig(f"{plots_path}/{fig_name_3}.png", dpi=300)
+else:
+    fig.tight_layout()
+    fig.savefig(f"{plots_path}/{fig_name}.png", dpi=300)
+    fig.savefig(f"{plots_path}/SVG/SVG_{fig_name}.svg", format="svg")
+
 
 if plot_trajectories:
     print("\u2B95 Plotting trajectories \u21B4")
-    st.plot_trajectories(x_2s,y_2s,traj_plots_interval,plot_valids_only)
+    st.plot_trajectories(x_2s,y_2s)

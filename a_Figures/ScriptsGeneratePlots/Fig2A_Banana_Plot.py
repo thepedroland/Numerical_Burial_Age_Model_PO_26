@@ -1,15 +1,18 @@
 from matplotlib import pyplot as plt
 from matplotlib.patches import Ellipse
-from z_AuxDataScripts.aux_scripts.constant_steady_lines_model import burial_exposure_model
-from z_AuxDataScripts.aux_scripts.nuclide_prod_concentration import *
+from z_AuxData_Scripts.aux_pyScripts.constant_steady_lines_model import burial_exposure_model
+from z_AuxData_Scripts.aux_pyScripts.nuclide_prod_concentration import *
 import matplotlib.legend_handler as handler
 import matplotlib as mpl
 import os
 import pandas as pd
 from matplotlib.ticker import FixedLocator
 import warnings
+import matplotlib as mpl
 
 mpl.rcParams['font.family'] = 'Arial'
+plt.rcParams.update({'mathtext.default':  'regular' })
+
 warnings.filterwarnings('ignore')
 #------SET UP PLOT------#
 
@@ -19,7 +22,7 @@ Rc_value = 'mean' #can be mean, min or max within the 40Myrs
 density = 1.7
 
 ##------------------------##
-print(f"\u25B6Running banana diagram using LSDn_{Rc_value}")
+print(f"\u25B6 Running banana diagram using LSDn_{Rc_value}")
 
 class HandlerEllipse(handler.HandlerPatch):
     def create_artists(self, legend, orig_handle,
@@ -33,9 +36,9 @@ class HandlerEllipse(handler.HandlerPatch):
 
 ####----IMPORTING DATA----########
 main_path = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
-file_path = main_path + "/support/data/samples_amazon_23_data.csv"
+file_path = main_path + "/z_AuxData_Scripts/data/samples_amazon_23_data.csv"
 
-fig_dir = main_path + "/generate_figures/figures"
+fig_dir = main_path + "/a_Figures/Plots"
 fig_name = "Fig2A_banana_plot_diagram"
 
 df_data_samples = pd.read_csv(file_path)
@@ -74,7 +77,7 @@ color_edge = {"flood": tuple([x / 255.0 for x in flood]),
 ##----------PRODUCTION ZONE----##
 
 lines_model = burial_exposure_model()
-lines_model.plot_steady_state_model(Rc_value=Rc_value)
+lines_model.plot_burial_exposure_model(Rc_value=Rc_value)
 
 #######----PLOTTING----########
 
@@ -85,7 +88,7 @@ h_red = Ellipse((0,0), 0.2, 0.2, facecolor=color_ellipse["burial"], label='Burie
 h_blue = Ellipse((0,0), 0.2, 0.2, facecolor=color_ellipse["surface"], label='Permanent \nflow',
                  edgecolor=color_edge["surface"],linewidth=0.5)
 
-text_font_size =  10
+text_font_size =  16
 font_size_labels = 8
 
 theta = np.linspace(0, 2 * np.pi, 100)
@@ -227,16 +230,15 @@ ax.set_xscale("log")
 ax.set_facecolor(color="#FAF4EF")
 ax.set_xlabel("$^{10}$Be Concentration [at/g]", fontsize=text_font_size,fontname="Arial")
 ax.set_ylabel("$^{26}$Al/$^{10}$Be", fontsize=text_font_size,fontname="Arial")
-# x_ticks = [1e4, 1e5, 1e6]
-# ax.xaxis.set_major_locator(FixedLocator(x_ticks))
-# # Format them as scientific notation or however you prefer
-# ax.set_xticklabels(["$10^4$", "$10^5$", "$10^6$"], fontsize=12, fontname="Arial")
+x_ticks = [1e4, 1e5, 1e6]
+ax.xaxis.set_major_locator(FixedLocator(x_ticks))
+ax.set_xticklabels(["$10^4$", "$10^5$", "$10^6$"], fontsize=15, fontname="Arial")
 
 # --- Fix Y-Axis (Linear Scale) ---
 # This solves your original request: Only 3, 4, 5, 6 showing
 y_ticks = [3, 4, 5, 6,7]
 ax.yaxis.set_major_locator(FixedLocator(y_ticks))
-ax.set_yticklabels(["3", "4", "5", "6","7"], fontsize=text_font_size, fontname="Arial")
+ax.set_yticklabels(["3", "4", "5", "6","7"], fontsize=15, fontname="Arial")
 
 # Set limits AFTER setting ticks to ensure they don't get overridden
 ax.set_xlim(1e4, 1e6)
@@ -267,7 +269,7 @@ plt.legend(
 fig = plt.gcf()
 fig.set_size_inches(4,4.2)
 
-plt.savefig(f"{fig_dir}/{fig_name}_{scaling_method}_{Rc_value}.png", dpi=300, bbox_inches="tight")
+plt.savefig(f"{fig_dir}/{fig_name}_LSDn_{Rc_value}.png", dpi=300, bbox_inches="tight")
 plt.savefig(f"{fig_dir}/SVG/SVG_{fig_name}.svg", format="svg", bbox_inches="tight")
 
 plt.show()

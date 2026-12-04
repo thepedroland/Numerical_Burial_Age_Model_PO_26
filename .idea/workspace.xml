@@ -5,40 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8c973ac9-ed6e-4222-8542-60e62b36280e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/FigSXX_channels_lateral_migration.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/z_AuxData_Scripts/Tables_Supp_Info/TableS1_10Be_measurements.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/z_AuxData_Scripts/Tables_Supp_Info/TableS2_26Al_measurements.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/z_AuxData_Scripts/Tables_Supp_Info/TableS3_CRONUS_output_corrected_erosion_be_al.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/z_AuxData_Scripts/ploting_greenberg_data.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_DataResults/NumSimResults/used_parameters_BV-018_RSurface_D1.7.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/a_DataResults/NumSimResults/have_to_replace_older_one_411_used_parameters_BV-018_RSurface_D1.7.xlsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData/BMI_num_model_burial_trajectory.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData/BMI_num_model_burial_trajectory.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData/RUN_num_model_burial_trajectory.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData/RUN_num_model_burial_trajectory.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/Fig2A_banana_plot_diagram_LSDn_mean.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/Fig2A_banana_plot_diagram_LSDn_mean.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/Fig2B_secular_equilibrium_sb11_sb17.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/Fig2B_secular_equilibrium_sb11_sb17.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/Fig3_Solutions_Profile_Ages_D1.7.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/Fig3_Solutions_Profile_Ages_D1.7.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/Fig4_erosion_rate_relief_graph.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/Fig4_erosion_rate_relief_graph.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/SVG/SVG_Fig2A_banana_plot_diagram.svg" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/SVG/SVG_Fig2A_banana_plot_diagram.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/SupMaterial/FigS5_secular_equilibrium_sb18.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/SupMaterial/FigS5_secular_equilibrium_sb18.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/SupMaterial/FigS8_Rc_variation_time.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/SupMaterial/FigS8_Rc_variation_time.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/SupMaterial/FigSX_Depo_analysis.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/SupMaterial/FigSX_Depo_analysis.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/edited/edited_fig1.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/edited/edited_fig1.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/edited/edited_fig2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/Plots/edited/edited_fig3.png" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/Plots/edited/edited_fig3.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/Fig2A_Banana_Plot.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/Fig2A_Banana_Plot.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/Fig2B_S5_Sec_equilibrium.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/Fig2B_S5_Sec_equilibrium.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/Fig3_S2toS6_Age_solutions.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/Fig3_S2toS6_Age_solutions.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/Fig4_relief_erosion_rate_graphs.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/Fig4_relief_erosion_rate_graphs.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/FigS3_calc_Rc.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/FigS3_calc_Rc.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/FigSX_sensitivity_deposition.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots/FigSX_sensitivity_deposition.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/Tables_SM/TableS1_10Be_measurements.xlsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/Tables_SM/TableS2_26Al_measurements.xlsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/Tables_SM/TableS3_CRONUS_output_corrected_erosion_be_al.xlsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/Tables_SM/TableS4_sampling_space.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/z_AuxData_Scripts/Tables_Supp_Info/TableS4_sampling_space.xlsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts/misc_functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts/misc_functions.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts/nuclide_prod_concentration.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts/nuclide_prod_concentration.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts/solution_trajectories.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts/solution_trajectories.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/data/SM_profiles_Amazon.html" beforeDir="false" afterPath="$PROJECT_DIR$/z_AuxData_Scripts/data/SI_density_profiles_Amazon.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/data/CRONUS_output_results_erosion_all_be_al.csv" beforeDir="false" afterPath="$PROJECT_DIR$/z_AuxData_Scripts/data/CRONUS_output_NOT_CC_results_erosion_all_be_al.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/data/corrected_erosion_rates.csv" beforeDir="false" afterPath="$PROJECT_DIR$/z_AuxData_Scripts/data/CC_erosion_rates.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_AuxData_Scripts/data/corrected_inputs_CRONUS_calc.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/z_AuxData_Scripts/data/CC_inputs_CRONUS_calc.xlsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/zz_Supp_Information/Tables_xlsx/TableS3_CRONUS_output_corrected_erosion_be_al.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/zz_Supp_Information/Tables_xlsx/TableS3_CRONUS_output_CC_erosion_be_al.xlsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,14 +18,14 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="792" />
+    <option name="cachedIndexableFilesCount" value="809" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="Jupyter Notebook" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -81,62 +53,68 @@
   &quot;associatedIndex&quot;: 1
 }</component>
   <component name="ProjectId" id="3L0T4Q9VvLCo0fxEawXxKBSaIqS" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.BMI_num_model_burial_trajectory.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Fig2A_Banana_Plot.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Fig2B_S5_Sec_equilibrium.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Fig3_S2toS6_Age_solutions.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.Fig4_relief_erosion_rate_graphs.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Fig4_york_regression_erosion_rate_ksn_graph.executor&quot;: &quot;Run&quot;,
-    &quot;Python.FigS3_calc_Rc.executor&quot;: &quot;Run&quot;,
-    &quot;Python.FigSXX_channels_lateral_migration.executor&quot;: &quot;Run&quot;,
-    &quot;Python.FigSX_sensitivity_deposition.executor&quot;: &quot;Run&quot;,
-    &quot;Python.RUN_num_model_burial_trajectory.executor&quot;: &quot;Run&quot;,
-    &quot;Python.combine_data.executor&quot;: &quot;Run&quot;,
-    &quot;Python.forbiden_zone.executor&quot;: &quot;Run&quot;,
-    &quot;Python.misc_functions.executor&quot;: &quot;Run&quot;,
-    &quot;Python.nuclide_prod_concentration.executor&quot;: &quot;Run&quot;,
-    &quot;Python.solution_trajectories.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/pedro_oliveira/Library/CloudStorage/OneDrive-CUNY/PhD_LIFE/py_repositories/numerical_MC_Burial_Ages_PO/z_AuxData_Scripts&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.BMI_num_model_burial_trajectory.executor": "Run",
+    "Python.Fig2A_Banana_Plot.executor": "Run",
+    "Python.Fig2B_S5_Sec_equilibrium.executor": "Run",
+    "Python.Fig3_S2toS6_Age_solutions.executor": "Debug",
+    "Python.Fig4_relief_erosion_rate_graphs.executor": "Run",
+    "Python.Fig4_york_regression_erosion_rate_ksn_graph.executor": "Run",
+    "Python.FigS3_calc_Rc.executor": "Run",
+    "Python.FigSXX_channels_lateral_migration.executor": "Run",
+    "Python.FigSX_sensitivity_deposition.executor": "Run",
+    "Python.RUN_num_model_burial_trajectory.executor": "Run",
+    "Python.RUN_shielding_calculation.executor": "Run",
+    "Python.combine_data.executor": "Run",
+    "Python.forbiden_zone.executor": "Run",
+    "Python.gemini-code-1796308067558.executor": "Run",
+    "Python.misc_functions.executor": "Run",
+    "Python.nuclide_prod_concentration.executor": "Run",
+    "Python.solution_trajectories.executor": "Run",
+    "Python.testing_py.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/pedro_oliveira/Library/CloudStorage/OneDrive-CUNY/PhD_LIFE/py_repositories/numerical_MC_Burial_Ages_PO/zzz_ExtraAnalyzes/Topo_shielding_analysis",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/zzz_ExtraAnalyzes/Topo_shielding_analysis" />
+      <recent name="$PROJECT_DIR$/zz_Supp_Information/Density_profile_references" />
+      <recent name="$PROJECT_DIR$/z_AuxData_Scripts/data/soil_density_reference_files" />
       <recent name="$PROJECT_DIR$/z_AuxData_Scripts" />
       <recent name="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData/testing_trajectories" />
-      <recent name="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData" />
-      <recent name="$PROJECT_DIR$/z_AuxDataScripts/data/TablesCosmo" />
-      <recent name="$PROJECT_DIR$/a_Figures/Plots" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/z_AuxData_Scripts" />
-      <recent name="$PROJECT_DIR$/z_AuxData_Scripts/Tabular_Data" />
       <recent name="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts" />
-      <recent name="$PROJECT_DIR$/z_AuxData_Scripts/Tabular_Data/Column_Desc" />
-      <recent name="$PROJECT_DIR$/z_ExtraAnalyzes" />
+      <recent name="$PROJECT_DIR$/zzz_ExtraAnalyzes" />
+      <recent name="$PROJECT_DIR$/zz_Supp_Information/Tables_xlsx" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/z_AuxData_Scripts" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -163,6 +141,9 @@
       <workItem from="1794826008024" duration="4154000" />
       <workItem from="1794836171127" duration="3523000" />
       <workItem from="1794915107582" duration="897000" />
+      <workItem from="1795002333623" duration="7388000" />
+      <workItem from="1795088800578" duration="12013000" />
+      <workItem from="1796293980070" duration="12515000" />
     </task>
     <servers />
   </component>
@@ -173,12 +154,12 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
-          <url>file://$PROJECT_DIR$/z_ExtraAnalyzes/analysing_depo_rates.ipynb</url>
+          <url>file://$PROJECT_DIR$/zzz_ExtraAnalyzes/analysing_depo_rates.ipynb</url>
           <line>57</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
-          <url>file://$PROJECT_DIR$/z_ExtraAnalyzes/lateral_erosion.ipynb</url>
+          <url>file://$PROJECT_DIR$/zzz_ExtraAnalyzes/lateral_erosion.ipynb</url>
           <line>1</line>
           <option name="timeStamp" value="7" />
         </line-breakpoint>
@@ -197,9 +178,12 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$FigSXX_channels_lateral_migration.coverage" NAME="FigSXX_channels_lateral_migration Coverage Results" MODIFIED="1794826145246" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots" />
-    <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$Fig3_S2toS6_Age_solutions.coverage" NAME="Fig3_S2toS6_Age_solutions Coverage Results" MODIFIED="1793884159621" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$Fig4_york_regression_erosion_rate_ksn_graph.coverage" NAME="Fig4_york_regression_erosion_rate_ksn_graph Coverage Results" MODIFIED="1793105541852" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots" />
+    <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$Fig3_S2toS6_Age_solutions.coverage" NAME="Fig3_S2toS6_Age_solutions Coverage Results" MODIFIED="1793884159621" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$misc_functions.coverage" NAME="misc_functions Coverage Results" MODIFIED="1792766334793" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/z_AuxDataScripts/aux_scripts" />
+    <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$gemini_code_1796308067558.coverage" NAME="gemini-code-1796308067558 Coverage Results" MODIFIED="1796308197094" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/Downloads" />
+    <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$testing_py.coverage" NAME="testing_py Coverage Results" MODIFIED="1796305233606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/zzz_ExtraAnalyzes/Topo_shielding_analysis" />
+    <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$RUN_shielding_calculation.coverage" NAME="RUN_shielding_calculation Coverage Results" MODIFIED="1796313973091" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/zzz_ExtraAnalyzes/Topo_shielding_analysis" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$RUN_num_model_burial_trajectory.coverage" NAME="RUN_num_model_burial_trajectory Coverage Results" MODIFIED="1794069239405" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$Fig2A_Banana_Plot.coverage" NAME="Fig2A_Banana_Plot Coverage Results" MODIFIED="1793787230845" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$nuclide_prod_concentration.coverage" NAME="nuclide_prod_concentration Coverage Results" MODIFIED="1793793545955" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts" />

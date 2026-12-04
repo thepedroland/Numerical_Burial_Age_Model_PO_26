@@ -11,7 +11,7 @@ fig_dir = main_path + "/a_Figures/Plots"
 
 fig_name = "Fig4_erosion_rate_relief_graph"
 
-data_file = main_path + "/z_AuxData_Scripts/data/corrected_erosion_rates.csv"
+data_file = main_path + "/z_AuxData_Scripts/data/CC_erosion_rates.csv"
 
 remove_samples = []
 

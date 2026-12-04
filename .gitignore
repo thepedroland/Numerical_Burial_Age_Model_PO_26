@@ -1,4 +1,3 @@
-a_DataResults/NumSimResults/trajectories
 zzz_ExtraAnalyzes/Production_Rates_Calculator-main
 zzz__backup
 a_Figures/Plots/SVG
@@ -7,4 +6,4 @@ z_AuxData_Scripts/aux_scripts/matlab/modified_functions
 z_AuxData_Scripts/DrainageBasins
 .venv
 zzz_ExtraAnalyzes
-a_DataResults/NumSimResults/testing*
+a_DataResults/NumSimResults

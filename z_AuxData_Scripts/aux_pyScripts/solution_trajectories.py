@@ -7,10 +7,10 @@ from z_AuxData_Scripts.aux_pyScripts.produce_burial_exposure_model import burial
 
 class set_trajectories:
     def __init__(self,sample_id,reference_sample,density,folder_path,plots_path):
-        self.path_fig = plots_path + f"/solution_trajectories_[{sample_id}]_D{density}.pdf"
+        self.path_fig = plots_path + f"/solution_trajectories_[{sample_id}]_D{density}_test.pdf"
         self.pdf = PdfPages(self.path_fig)
         self.fig, self.ax = plt.subplots(dpi=30)  # low dpi = smaller/faster pages
-        self.path_pickle = folder_path + f"/trajectories/Trajectories_latest_[BV-018]_RSB-017_D1.7.pkl"
+        self.path_pickle = folder_path + f"/testing_Trajectories_[{sample_id}]_R{reference_sample}_D1.7.pkl"
         self.df = pd.read_pickle(self.path_pickle)
 
     def plot_trajectories(self,x_2s, y_2s):
@@ -18,7 +18,7 @@ class set_trajectories:
         for run, (be_serie, ratio_serie) in tqdm(enumerate(zip(self.df["N10 series"], self.df["Ratio series"])),
                                                  total=len(self.df),
                                                  desc="Plotting trajectories"):
-            if run % 300 == 0:
+            if run % 1 == 0:
                 self.ax.plot(list(be_serie), list(ratio_serie))
 
                 # Plot circles every 100,000 years (every 10 rows since timestep is 10,000 years)
@@ -31,7 +31,7 @@ class set_trajectories:
                 lines_between = lines_model.plot_burial_exposure_model(
                     Rc_value='mean', checking_only=True)
 
-                self.ax.fill(  # <-- FIX: plt.fill -> ax.fill (consistency with 'ax')
+                self.ax.fill(
                     x_2s, y_2s,
                     linestyle="--",
                     linewidth=0.8, alpha=0.5,

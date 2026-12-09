@@ -1,4 +1,6 @@
 import numpy as np
+from scipy.special.cython_special import radian
+
 from z_AuxData_Scripts.aux_pyScripts import *
 from z_AuxData_Scripts.aux_pyScripts import models_constants as constants
 
@@ -67,41 +69,68 @@ class deposition_trajectories():
 
         dt = 10000
 
-        n_burial = int(round(self.time_burial / dt))
-        n_erosion = int(round(self.time_erosion / dt))
+        if self.sample_id == "BV-018_C":
 
-        self.sed_accum = (self.deposition_rate) * dt
-        self.ero_thickness = (self.erosion_rate) * dt
+            n_burial = int(round(self.time_burial / dt))
 
-        if self.reference_sample !="Surface":
             self.current_depth = self.burial_depth
+            self.ero_thickness = (self.erosion_rate) * dt
+
+            total_t = self.time_burial
+
+            self.profile_times = []
+            self.profile_depths = []
+            self.lh_list = []
+
+            for _ in range(n_burial):
+                if self.current_depth > self.final_depth:
+                    self.current_depth -= self.ero_thickness
+                    if self.current_depth < self.final_depth:
+                        self.current_depth = self.final_depth
+                total_t -= dt
+                self.profile_times.append(total_t)
+                self.profile_depths.append(self.current_depth)
+                self.lh_list.append(self.current_depth/np.tan(radian(70)))
+                self.norm_x = 1/np.array(self.lh_list)
+
+                self.data_prod_be, self.data_prod_al,Rc_time = c_p.LSDn_var_production_nuclides(self.profile_times,Rc_value="free",z_cm_list=self.profile_depths,shielding_value=True)
+
         else:
-            self.current_depth = 0  # 0cm initial
+            n_burial = int(round(self.time_burial / dt))
+            n_erosion = int(round(self.time_erosion / dt))
 
-        total_t = self.time_burial + self.time_erosion
+            self.sed_accum = (self.deposition_rate) * dt
+            self.ero_thickness = (self.erosion_rate) * dt
 
-        self.profile_times = []
-        self.profile_depths = []
+            if self.reference_sample !="Surface":
+                self.current_depth = self.burial_depth
+            else:
+                self.current_depth = 0  # 0cm initial
 
-        for _ in range(n_burial):
-            if self.current_depth < self.burial_depth:
-                self.current_depth += self.sed_accum
-                if self.current_depth > self.burial_depth:
-                    self.current_depth = self.burial_depth
-            total_t -= dt
-            self.profile_times.append(total_t)
-            self.profile_depths.append(self.current_depth)
+            total_t = self.time_burial + self.time_erosion
 
-        for _ in range(n_erosion):
-            if self.current_depth > self.final_depth:
-                self.current_depth -= self.ero_thickness
-                if self.current_depth < self.final_depth:
-                    self.current_depth = self.final_depth
-            total_t -= dt
-            self.profile_times.append(total_t)
-            self.profile_depths.append(self.current_depth)
+            self.profile_times = []
+            self.profile_depths = []
 
-        self.data_prod_be, self.data_prod_al,Rc_time = c_p.LSDn_var_production_nuclides(self.profile_times,Rc_value="free",z_cm_list=self.profile_depths)
+            for _ in range(n_burial):
+                if self.current_depth < self.burial_depth:
+                    self.current_depth += self.sed_accum
+                    if self.current_depth > self.burial_depth:
+                        self.current_depth = self.burial_depth
+                total_t -= dt
+                self.profile_times.append(total_t)
+                self.profile_depths.append(self.current_depth)
+
+            for _ in range(n_erosion):
+                if self.current_depth > self.final_depth:
+                    self.current_depth -= self.ero_thickness
+                    if self.current_depth < self.final_depth:
+                        self.current_depth = self.final_depth
+                total_t -= dt
+                self.profile_times.append(total_t)
+                self.profile_depths.append(self.current_depth)
+
+            self.data_prod_be, self.data_prod_al,Rc_time = c_p.LSDn_var_production_nuclides(self.profile_times,Rc_value="free",z_cm_list=self.profile_depths)
 
         for prod_total_al,prod_total_be in zip(self.data_prod_al[0],self.data_prod_be[0]):
 

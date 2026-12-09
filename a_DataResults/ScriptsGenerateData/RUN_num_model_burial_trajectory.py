@@ -1,3 +1,6 @@
+import sys
+sys.path.append(r"/Users/pedro_oliveira/Library/CloudStorage/OneDrive-CUNY/PhD_LIFE/py_repositories/numerical_MC_Burial_Ages_PO/z_AuxData_Scripts/aux_pyScripts")
+
 import warnings
 warnings.filterwarnings('ignore', category=SyntaxWarning)
 from types import SimpleNamespace
@@ -30,9 +33,8 @@ def start_batch_simulation(_):
     depo_rate = 10 **(rng.uniform(cfg.dep_low.item(), cfg.dep_high.item()))
     erosion_rate = rng.uniform(cfg.ero_low, cfg.ero_high)
 
-    if cfg.sample_id == "BV-018":
+    if cfg.sample_id == "BV-018_A":
         final_depth = np.round(rng.uniform(var.final_depth_min_sample, var.final_depth_max_sample), 1)
-        time_burial = 0
 
     else:
         time_erosion = 0
@@ -65,23 +67,30 @@ def start_batch_simulation(_):
             marker = True
 
     return dm.run_model()
+
+####----CHANGE PARAMETERS AND SAMPLE BELOW ------#####
+
 if __name__ == "__main__":
 
     main_path = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
     path_table = os.path.join(main_path, "a_DataResults", "NumSimResults")
 
-    sample_id = "BV-018"
-    reference_sample = "SB-017" #use Surface when starting from samples at the surface
+    sample_id = "BV-018_C" #sample BV-018 runs as BV-018_A, BV-018_B and BV-018_C - see scenarios in SI
+
+    if sample_id == "BV-018_B" or sample_id == "BV-018_C":
+        reference_sample = "SB-017"
+    else:
+        reference_sample = "Surface"
 
     ###----MODEL PARAMETERS-----####
     density = 1.7
-    n_trials = 10000
+    n_trials = 5
 
-    time_burial_min, time_burial_max = 18_000_000, 20_000_000
+    time_burial_min, time_burial_max = 2_000_000, 5_000_000
     time_erosion_min, time_erosion_max = 1_000_000, 20_000_000
 
     depo_rate_min, depo_rate_max = 0.0001, 0.01  # cm/yr
-    erosion_min, erosion_max = 5e-4,2.5e-3  # cm/yr
+    erosion_min, erosion_max = 5e-4,2.5e-3  # cm/yr - for BV-018_A
 
     dep_low = np.log10(depo_rate_min)
     dep_high = np.log10(depo_rate_max)

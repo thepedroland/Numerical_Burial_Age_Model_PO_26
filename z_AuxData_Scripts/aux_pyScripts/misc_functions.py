@@ -26,58 +26,54 @@ def load_dataset(sample_id=None,reference_sample=None):
 
     if sample_id is None:
         return all_sample_names, all_n10, all_n26,all_description_sample
+    print(sample_id[:6])
+    measured_n10 = float(df_data_samples[df_data_samples['sample_names'] == sample_id[:6]]['n10_measured'].item())
+    measured_n26 = float(df_data_samples[df_data_samples['sample_names'] == sample_id[:6]]['n26_measured'].item())
 
-    measured_n10 = float(df_data_samples[df_data_samples['sample_names'] == sample_id]['n10_measured'].item())
-    measured_n26 = float(df_data_samples[df_data_samples['sample_names'] == sample_id]['n26_measured'].item())
-
-    stn_dev_n10 = df_data_samples.loc[df_data_samples['sample_names'] == sample_id]['std_dev_n10'].values[0]
-    stn_dev_n26 = df_data_samples.loc[df_data_samples['sample_names'] == sample_id]['std_dev_n26'].values[0]
+    stn_dev_n10 = df_data_samples.loc[df_data_samples['sample_names'] == sample_id[:6]]['std_dev_n10'].values[0]
+    stn_dev_n26 = df_data_samples.loc[df_data_samples['sample_names'] == sample_id[:6]]['std_dev_n26'].values[0]
 
     if reference_sample != "Surface":
-        print("in if")
-        burial_depth_min_sample = 600
-        burial_depth_max_sample = 4000
-        final_depth_min_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id]['depth_min'].values[0]
-        final_depth_max_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id]['depth_max'].values[0]
+        if sample_id == "BV-018_B":
+            burial_depth_min_sample = 500
+            burial_depth_max_sample = 900
+
+        if sample_id == "BV-018_C":
+            burial_depth_min_sample = 3000
+            burial_depth_max_sample = 5000
+
+        final_depth_min_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id[:6]]['depth_min'].values[0]
+        final_depth_max_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id[:6]]['depth_max'].values[0]
         measured_min_n10 = float(df_data_samples[df_data_samples['sample_names'] == reference_sample]['n10_measured'].item()) - df_data_samples.loc[df_data_samples['sample_names'] == reference_sample]['std_dev_n10'].values[0]
         measured_max_n10 = float(df_data_samples[df_data_samples['sample_names'] == reference_sample]['n10_measured'].item()) + df_data_samples.loc[df_data_samples['sample_names'] == reference_sample]['std_dev_n10'].values[0]+3e4
-        print(measured_min_n10,measured_max_n10)
-
-        ratio_ref_idx = df_data_samples.index.get_loc(
-            df_data_samples[df_data_samples['sample_names'] == reference_sample].index[0]
-        )
-        ratio_ref = ratio_n26_n10[ratio_ref_idx]
-        y_err = (ratio_ref) * \
-                    (np.sqrt((all_std_dev_n26[ratio_ref_idx] / all_n26[ratio_ref_idx]) ** 2
-                             + (all_std_dev_n10[ratio_ref_idx] / all_n10[ratio_ref_idx]) ** 2))
-        measured_ratio_min_c = ratio_ref - y_err
-        measured_ratio_max_c = ratio_ref + y_err
+        # The additional 3e4 is to give a wider range of initial Be10
+        #the ratio is free within 0 to 6.5
+        measured_ratio_min_c = 0
+        measured_ratio_max_c = 6.5
 
     else:
-        print("in else")
         measured_min_n10_idx = np.argmin(np.where(all_description_sample != 'burial', all_n10, np.inf))
         measured_min_n10 = all_n10[measured_min_n10_idx] - all_std_dev_n10[measured_min_n10_idx]
         measured_max_n10_idx = np.argmax(np.where(all_description_sample != 'burial', all_n10, -np.inf))
         measured_max_n10 = all_n10[measured_max_n10_idx] + all_std_dev_n10[measured_max_n10_idx]
-        burial_depth_min_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id]['depth_min'].values[0]
-        burial_depth_max_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id]['depth_max'].values[0]
+        burial_depth_min_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id[:6]]['depth_min'].values[0]
+        burial_depth_max_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id[:6]]['depth_max'].values[0]
         final_depth_min_sample = burial_depth_min_sample
         final_depth_max_sample = burial_depth_max_sample
 
-        if sample_id == "BV-018":
-            print("here")
+        if sample_id == "BV-018_A":
             burial_depth_min_sample = 3000
             burial_depth_max_sample = 5000
 
-            final_depth_min_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id]['depth_min'].values[0] #only for bv018
-            final_depth_max_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id]['depth_max'].values[0]
+            final_depth_min_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id[:6]]['depth_min'].values[0] #only for bv018
+            final_depth_max_sample = df_data_samples.loc[df_data_samples['sample_names'] == sample_id[:6]]['depth_max'].values[0]
 
         ratio_min_idx = np.argmin(np.where(all_description_sample != 'burial', ratio_n26_n10, np.inf))
         ratio_min = ratio_n26_n10[ratio_min_idx]
         y_err_min = (ratio_n26_n10[ratio_min_idx]) * \
                     (np.sqrt((all_std_dev_n26[ratio_min_idx] / all_n26[ratio_min_idx]) ** 2
                              + (all_std_dev_n10[ratio_min_idx] / all_n10[ratio_min_idx]) ** 2))
-        measured_ratio_min_c = 0
+        measured_ratio_min_c = ratio_min - y_err_min
 
         ratio_max_idx = np.argmax(np.where(all_description_sample != 'burial', ratio_n26_n10, -np.inf))
         ratio_max = ratio_n26_n10[ratio_max_idx]
@@ -85,7 +81,7 @@ def load_dataset(sample_id=None,reference_sample=None):
         y_err_max = (ratio_n26_n10[ratio_max_idx]) * \
                     (np.sqrt((all_std_dev_n10[ratio_max_idx] / all_n10[ratio_max_idx]) ** 2
                              + (all_std_dev_n10[ratio_max_idx] / all_n10[ratio_max_idx]) ** 2))
-        measured_ratio_max_c = 6.5
+        measured_ratio_max_c = ratio_max + y_err_max
 
     return SimpleNamespace(**locals())
 

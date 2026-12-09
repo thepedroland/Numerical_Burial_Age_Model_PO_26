@@ -1,3 +1,6 @@
+import sys
+sys.path.append(r"/Users/pedro_oliveira/Library/CloudStorage/OneDrive-CUNY/PhD_LIFE/py_repositories/numerical_MC_Burial_Ages_PO/z_AuxData_Scripts/aux_pyScripts")
+
 import numpy as np
 from matplotlib import pyplot as plt
 import pandas as pd
@@ -12,11 +15,11 @@ from cmcrameri import cm
 plt.rcParams['font.family'] = 'Arial'
 plt.rcParams['axes.linewidth'] = 0.5
 
-samples_id =  ["BV-018","SB-013","SB-011", "SB-017"]
+samples_id =  ["BV-018_B"]
 density = 1.7
-plot_trajectories = False
+plot_trajectories = True
 
-reference_sample = "Surface"
+reference_sample = "SB-017"
 
 main_path = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 folder_path = os.path.join(main_path, "a_DataResults","NumSimResults")
@@ -37,7 +40,9 @@ else:
 
 for i, sample_id in enumerate(samples_id):
     print("\u2B95 Plotting sample:", sample_id)
-    file_name_csv = os.path.join(folder_path, f"Results_[{sample_id}]_R{reference_sample}_D{density}.csv")
+    file_name_csv = os.path.join(folder_path, f"testing_Results_[{sample_id}]_R{reference_sample}_D{density}.csv")
+    print(f"Looking for file: {file_name_csv}")
+
     try:
         results_run = pd.read_csv(file_name_csv)
         print("\u2B95 Reading data from:", file_name_csv)
@@ -169,7 +174,6 @@ for i, sample_id in enumerate(samples_id):
     # --- inset histogram anchored to THIS subplot's bounding box, not the whole figure ---
 
     bins = np.linspace(0, limit, 20)
-    print(f"{sample_id} bins: {bins}")
 
     if sample_id == "SB-013":
         gap = 0.02

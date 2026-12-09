@@ -21,23 +21,18 @@ class cosmo_production:
             return [float(x)]
         return np.array(x, dtype=float).flatten().tolist()
 
-    def LSDn_var_production_nuclides(self, time_list, Rc_value, z_cm_list=None,shielding_value=None):
+    def LSDn_var_production_nuclides(self, time_list, Rc_value, z_cm_list=None,shielding_list=None,lam_eff_list=None):
 
-        if shielding_value:
-
-            s0 = 0.77
-            lam_eff = 172.11
-
+        if shielding_list is not None:
             z_gcm2_list = [z_cm * self.density for z_cm in z_cm_list]  # depth in z_cm in cm converted to g/z_cm2
-
 
             p_al_spa_list = [
                 (self.A0 * s0) * math.exp(-z_cm * self.density / lam_eff)
-                for z_cm in z_cm_list
+                for s0,lam_eff,z_cm in zip(shielding_list,lam_eff_list,z_cm_list)
             ]
             p_be_spa_list = [
                 (self.B0 * s0) * math.exp(-z_cm * self.density / lam_eff)
-                for z_cm in z_cm_list
+                for s0,lam_eff,z_cm in zip(shielding_list,lam_eff_list,z_cm_list)
             ]
 
         else:

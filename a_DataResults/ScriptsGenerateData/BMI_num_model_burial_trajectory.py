@@ -81,6 +81,7 @@ class deposition_trajectories():
             self.profile_times = []
             self.profile_depths = []
             self.lh_list = []
+            self.norm_x_list = []
 
             for _ in range(n_burial):
                 if self.current_depth > self.final_depth:
@@ -89,11 +90,14 @@ class deposition_trajectories():
                         self.current_depth = self.final_depth
                 total_t -= dt
                 self.profile_times.append(total_t)
-                self.profile_depths.append(self.current_depth)
-                self.lh_list.append(self.current_depth/np.tan(radian(70)))
-                self.norm_x = 1/np.array(self.lh_list)
 
-                self.data_prod_be, self.data_prod_al,Rc_time = c_p.LSDn_var_production_nuclides(self.profile_times,Rc_value="free",z_cm_list=self.profile_depths,shielding_value=True)
+                self.profile_depths.append(self.current_depth)
+
+                self.lh_list.append(float(self.current_depth / np.tan(np.radians(70.0))))
+                self.norm_x_list = 1/np.array(self.lh_list)
+
+            self.shielding_list, self.lam_eff_list = shielding_batch(self.lh_list,self.profile_depths,self.norm_x_list,angle_deg=70)
+            self.data_prod_be, self.data_prod_al,Rc_time = c_p.LSDn_var_production_nuclides(self.profile_times,Rc_value="free",z_cm_list=self.profile_depths,shielding_list=self.shielding_list,lam_eff_list=self.lam_eff_list)
 
         else:
             n_burial = int(round(self.time_burial / dt))

@@ -2,6 +2,7 @@ from z_AuxData_Scripts.aux_pyScripts import models_constants
 from z_AuxData_Scripts.aux_pyScripts.nuclide_prod_concentration import cosmo_production
 from z_AuxData_Scripts.aux_pyScripts.check_simple_exposure_region import check_simple_exposure_region
 from z_AuxData_Scripts.aux_pyScripts.produce_burial_exposure_model import burial_exposure_model
+from z_AuxData_Scripts.aux_pyScripts.shielding_module import shielding_batch
 
-__all__ = ["models_constants","cosmo_production", "check_simple_exposure_region", "burial_exposure_model"]
+__all__ = ["models_constants","cosmo_production", "check_simple_exposure_region", "burial_exposure_model","shielding_batch"]
 

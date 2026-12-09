@@ -15,7 +15,7 @@ from cmcrameri import cm
 plt.rcParams['font.family'] = 'Arial'
 plt.rcParams['axes.linewidth'] = 0.5
 
-samples_id =  ["BV-018_B"]
+samples_id =  ["BV-018_C"]
 density = 1.7
 plot_trajectories = True
 

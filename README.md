@@ -73,8 +73,7 @@ flowchart LR
 Please refer to the supporting information for more details.
 
 ### The outcome of one sample simulations
-![26Al/10Be vs 10Be trajectories for sample SB-017](a_Figures/Plots/SupMaterial/SB017_series_animation.gif)
-
+<img src="a_Figures/Plots/SupMaterial/SB017_series_animation.gif" alt="26Al/10Be vs 10Be trajectories for sample SB-017" width="400">
 
 ## Repository structure (to be updated)
 ````

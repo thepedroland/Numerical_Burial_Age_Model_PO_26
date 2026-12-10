@@ -7,7 +7,7 @@ The content in this repository can be used to reproduce the plots and generate r
 ---
 ## Overview
 
-The numerical burial model simulates the accumulation of cosmogenic nuclides for buried samples with in depth with continous production.
+The numerical burial model simulates the accumulation of cosmogenic nuclides for buried samples in depth with continous production.
 
 - **Scaling method:** LSDn
 - **Production pathways modeled:**
@@ -69,6 +69,13 @@ flowchart LR
     style NotChecked rx:10px,ry:10px,fill:#FAF4ES,stroke:#181A00,color:#black
     style Checked rx:10px,ry:10px
 ```
+**Note**: due to the nature of **sample BV-018**, its dating method is slighty different from the rest of the samples.
+Please refer to the supporting information for more details.
+
+### The outcome of one sample simulations
+![26Al/10Be vs 10Be trajectories for sample SB-017](a_Figures/Plots/SupMaterial/SB017_series_animation.gif)
+
+
 ## Repository structure (to be updated)
 ````
 numerical_MC_Burial_Ages_PO/
@@ -121,7 +128,7 @@ Note: topographic datasets were generated using MATLAB 2025a, with [TopoToolbox 
 
 <p style="line-height: 150%;">
 <strong>Reproduce dataset:</strong> Run MC simulations and generate results using <a href="a_DataResults/ScriptsGenerateData/RUN_num_model_burial_trajectory.py">this script</a><br>
-<strong>Plots</strong> Plots can be reproduced using <a href="a_Figures/ScriptsGeneratePlots">these scripts</a>
+<strong>Plots: </strong> Plots can be reproduced using <a href="a_Figures/ScriptsGeneratePlots">these scripts</a>
 
 **Note**: if you want to use the banana plot but for your own data use the script in 
 [_Fig2A_Banana_Plot.py_](a_Figures/ScriptsGeneratePlots/Fig2A_Banana_Plot.py) - you have to calibrate for the production rate of your study area!

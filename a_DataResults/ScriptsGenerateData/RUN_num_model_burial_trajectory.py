@@ -84,10 +84,10 @@ if __name__ == "__main__":
 
     ###----MODEL PARAMETERS-----####
     density = 1.7
-    n_trials = 5
+    n_trials = 5000
 
-    time_burial_min, time_burial_max = 2_000_000, 5_000_000
-    time_erosion_min, time_erosion_max = 1_000_000, 20_000_000
+    time_burial_min, time_burial_max = 1_000_000, 2_000_000
+    time_erosion_min, time_erosion_max = 1_000_000, 2_000_000
 
     depo_rate_min, depo_rate_max = 0.0001, 0.01  # cm/yr
     erosion_min, erosion_max = 5e-4,2.5e-3  # cm/yr - for BV-018_A

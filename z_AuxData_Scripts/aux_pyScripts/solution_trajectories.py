@@ -18,7 +18,7 @@ class set_trajectories:
         for run, (be_serie, ratio_serie) in tqdm(enumerate(zip(self.df["N10 series"], self.df["Ratio series"])),
                                                  total=len(self.df),
                                                  desc="Plotting trajectories"):
-            if run % 1 == 0:
+            if run % 10 == 0:
                 self.ax.plot(list(be_serie), list(ratio_serie))
 
                 # Plot circles every 100,000 years (every 10 rows since timestep is 10,000 years)

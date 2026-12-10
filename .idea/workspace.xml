@@ -120,12 +120,44 @@
       <recent name="$PROJECT_DIR$/z_AuxData_Scripts" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/a_Figures/Plots/SupMaterial" />
       <recent name="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts" />
       <recent name="$PROJECT_DIR$/a_DataResults/NumSimResults/protect" />
       <recent name="$PROJECT_DIR$/zzz_ExtraAnalyzes" />
       <recent name="$PROJECT_DIR$/zz_Supp_Information/Tables_xlsx" />
-      <recent name="$PROJECT_DIR$" />
     </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="RUN_num_model_burial_trajectory" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="numerical_MC_Burial_Ages_PO" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData/RUN_num_model_burial_trajectory.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.RUN_num_model_burial_trajectory" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -157,7 +189,7 @@
       <workItem from="1796378459694" duration="26795000" />
       <workItem from="1796648819671" duration="3873000" />
       <workItem from="1796724874201" duration="313000" />
-      <workItem from="1796725502674" duration="36947000" />
+      <workItem from="1796725502674" duration="41148000" />
     </task>
     <servers />
   </component>
@@ -220,8 +252,8 @@
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$pool.coverage" NAME="pool Coverage Results" MODIFIED="1796725016326" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/miniconda3/envs/numerical-mc-burial-ages-po/lib/python3.13/multiprocessing" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$testing_py.coverage" NAME="testing_py Coverage Results" MODIFIED="1796305233606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/zzz_ExtraAnalyzes/Topo_shielding_analysis" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$RUN_shielding_calculation.coverage" NAME="RUN_shielding_calculation Coverage Results" MODIFIED="1796396384317" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts" />
-    <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$RUN_num_model_burial_trajectory.coverage" NAME="RUN_num_model_burial_trajectory Coverage Results" MODIFIED="1796901431363" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$animation_trajectories.coverage" NAME="animation_trajectories Coverage Results" MODIFIED="1796903370633" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/zzz_ExtraAnalyzes" />
+    <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$RUN_num_model_burial_trajectory.coverage" NAME="RUN_num_model_burial_trajectory Coverage Results" MODIFIED="1796906772077" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_DataResults/ScriptsGenerateData" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$Fig2A_Banana_Plot.coverage" NAME="Fig2A_Banana_Plot Coverage Results" MODIFIED="1796902416324" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$Fig4_relief_erosion_rate_graphs.coverage" NAME="Fig4_relief_erosion_rate_graphs Coverage Results" MODIFIED="1793892120882" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/a_Figures/ScriptsGeneratePlots" />
     <SUITE FILE_PATH="coverage/numerical_MC_Burial_Ages_PO$nuclide_prod_concentration.coverage" NAME="nuclide_prod_concentration Coverage Results" MODIFIED="1796391354953" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/z_AuxData_Scripts/aux_pyScripts" />

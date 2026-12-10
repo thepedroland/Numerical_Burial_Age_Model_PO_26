@@ -33,8 +33,13 @@ def start_batch_simulation(_):
     depo_rate = 10 **(rng.uniform(cfg.dep_low.item(), cfg.dep_high.item()))
     erosion_rate = rng.uniform(cfg.ero_low, cfg.ero_high)
 
-    if cfg.sample_id == "BV-018_A" or cfg.sample_id == "BV-018_C":
+    if cfg.sample_id == "BV-018_A":
         final_depth = np.round(rng.uniform(var.final_depth_min_sample, var.final_depth_max_sample), 1)
+
+    elif cfg.sample_id == "BV-018_C":
+        final_depth = np.round(rng.uniform(var.final_depth_min_sample, var.final_depth_max_sample), 1)
+        time_burial = 0
+        depo_rate = 0
 
     else:
         time_erosion = 0

@@ -71,7 +71,7 @@ class deposition_trajectories():
 
         if self.sample_id == "BV-018_C":
 
-            n_burial = int(round(self.time_burial / dt))
+            n_erosion = int(round(self.time_erosion / dt))
 
             self.current_depth = self.burial_depth
             self.ero_thickness = (self.erosion_rate) * dt
@@ -83,7 +83,7 @@ class deposition_trajectories():
             self.lh_list = []
             self.norm_x_list = []
 
-            for _ in range(n_burial):
+            for _ in range(n_erosion):
                 if self.current_depth > self.final_depth:
                     self.current_depth -= self.ero_thickness
                     if self.current_depth < self.final_depth:

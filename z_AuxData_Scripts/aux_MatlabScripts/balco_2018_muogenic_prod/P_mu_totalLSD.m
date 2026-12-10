@@ -185,7 +185,6 @@ R = R_temp*0.44*60*60*24*365;
 % Attenuation lengths
 LambdaMu =(Href-h)./(log(phi_site)-log(phiRef));
 
-
 % Now calculate the production rates. 
 
 % Depth-dependent parts of the fast muon reaction cross-section
@@ -212,11 +211,12 @@ end;
 
 % fast muon production
 
-P_fast = phi.*Beta.*(Ebar.^aalpha).*sigma0.*Natoms;
+S_factor = 0.5;
+P_fast = (phi.*Beta.*(Ebar.^aalpha).*sigma0.*Natoms)*S_factor;
 
 % negative muon capture
 
-P_neg = R.*k_neg;
+P_neg = (R.*k_neg)*S_factor;
 
 % return 
 
